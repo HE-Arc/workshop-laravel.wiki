@@ -19,4 +19,16 @@ J'ai personnellement essayé de mettre le projet sur mon host avec Docker Deskto
 
 J'attire encore votre attention sur un quelque chose, si vous choisissez de changer votre lien entre WSL et Docker Desktop les containers disparaitront de Docker Desktop. Vous n'aurez simplement plus accès à ceux-ci car ils se trouveront sur l'autre OS. Il faudra donc simplement recréer les containers Docker en suivant la procédure fourni précédemment sur le répo du projet (vous devriez pouvoir reprendre à partir de docker-compose up -d...).
 
-Source pour creuser : https://stackoverflow.com/questions/63036490/docker-is-extremely-slow-when-running-laravel-on-nginx-container-wsl2
+Source pour creuser : https://stackoverflow.com/questions/63036490/docker-is-extremely-slow-when-running-laravel-on-nginx-container-wsl2 
+
+## Mass Assignment [WIP]
+https://stackoverflow.com/questions/22279435/what-does-mass-assignment-mean-in-laravel
+
+## Syntaxe {{ }}
+"Blade's {{ }} echo statements are automatically sent through PHP's htmlspecialchars function to prevent XSS attacks."  
+Source : https://laravel.com/docs/8.x/blade#displaying-data
+
+XSS : https://owasp.org/www-community/attacks/xss/
+
+## CSRF
+https://www.ionos.fr/digitalguide/serveur/securite/cross-site-request-forgery/
