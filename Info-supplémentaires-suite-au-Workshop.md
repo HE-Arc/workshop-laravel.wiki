@@ -1,6 +1,7 @@
 # Intro
 
 Voici quelques infos et réponses suite aux différentes questions et remarques que j'ai pu avoir lors du workshop du 23.09.2021.
+
 Si vous avez des questions, n'hésitez pas à me contacter, on peut aussi rapidement faire le point au début du prochain workshop.
 
 ## Localhost est lent...
