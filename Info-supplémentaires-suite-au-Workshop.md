@@ -21,8 +21,8 @@ J'attire encore votre attention sur un quelque chose, si vous choisissez de chan
 
 Source pour creuser : https://stackoverflow.com/questions/63036490/docker-is-extremely-slow-when-running-laravel-on-nginx-container-wsl2 
 
-## Mass Assignment [WIP]
-https://stackoverflow.com/questions/22279435/what-does-mass-assignment-mean-in-laravel
+## Mass Assignment
+https://laravel.com/docs/8.x/eloquent#mass-assignment
 
 ## Syntaxe {{ }}
 "Blade's {{ }} echo statements are automatically sent through PHP's htmlspecialchars function to prevent XSS attacks."  
