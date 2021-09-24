@@ -4,7 +4,7 @@ Voici quelques infos et réponses qui sont fréquemment posées lors du workshop
 
 Si vous avez des questions, n'hésitez pas à me contacter.
 
-## Localhost est lent...
+## Localhost est lent... problème et solution
 
 La plus part du temps cela est du à un ralentissement lors de la lecture/écriture de fichiers entre WSL et le host.  
 Si vous êtes dans le cas ou vous avez WSL installé, Docker Desktop utilisant l'engine de WSL (configurable dans Docker Desktops) et que votre projet se trouve sur votre host alors le problème vient probablement de là.
